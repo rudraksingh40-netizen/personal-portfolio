@@ -56,6 +56,7 @@ window.PORTFOLIO_DATA = {
       { value: "2", label: "Cisco Certificates" }
     ],
     universityLogo: "assets/logos/mit-adt-seal.png",
+    avatarUrl: "assets/images/profile-pfp-cutout.png",
     email: "rudraksingh40@gmail.com",
     resumeUrl: "#contact",
     socials: [
