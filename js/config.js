@@ -12,25 +12,50 @@ window.PORTFOLIO_DATA = {
     initials: "RS",
     firstName: "Rudra",
     role: "Computer Science Engineering Student",
+    yearBadge: "2nd Year (SY) B.Tech CSE • MIT ADT University",
+    rotatingRoles: [
+      "2nd Year CS Student @ MIT ADT University",
+      "Learning Python, C & Core CS",
+      "Exploring AI & Practical Software",
+      "Open to Internships & Collaborations"
+    ],
     availability: "Open to Internships & Collaborations",
     tagline:
-      "Computer Science Engineering student with a strong interest in technology, problem-solving, and building practical solutions.",
+      "Second-year Computer Science Engineering student at MIT Art, Design & Technology University, Pune — passionate about technology, problem-solving, and building practical solutions.",
     aboutTitle: "Learning by building practical solutions.",
     aboutParagraphs: [
-      "I'm a Computer Science Engineering student with a strong interest in technology, problem-solving, and building practical solutions.",
-      "I'm developing my skills in programming, software development, and core computer science concepts, and I'm eager to learn, collaborate, and take on new challenges."
+      "I'm a second-year Computer Science Engineering student at MIT Art, Design & Technology University, Pune (2025 – 2029) with a strong interest in technology, problem-solving, and building practical solutions.",
+      "Across my first two years of engineering, I've focused on building a solid foundation in Python, C, and core computer science subjects while applying design thinking and AI to real-world problems. I'm eager to learn, collaborate, and take on new challenges."
     ],
     highlights: [
-      { label: "Studying", value: "Computer Science Engineering" },
-      { label: "Focus", value: "Programming & Software Development" },
-      { label: "Languages", value: "Python, C" },
-      { label: "Certifications", value: "Cisco Python Essentials 1 & 2" }
+      {
+        label: "University",
+        value: "MIT ADT University, Pune",
+        logo: "assets/logos/mit-adt-seal.png"
+      },
+      {
+        label: "Current Year & Batch",
+        value: "Second Year (SY) • 2025 – 2029",
+        icon: "calendar"
+      },
+      {
+        label: "Programming Languages",
+        value: "Python, C",
+        logos: ["assets/logos/python.svg", "assets/logos/c.svg"]
+      },
+      {
+        label: "Certifications",
+        value: "Cisco Python Essentials 1 & 2",
+        logo: "assets/logos/cisco.svg",
+        monoLogo: true
+      }
     ],
     stats: [
-      { value: "2", label: "Projects" },
-      { value: "2", label: "Cisco Certificates" },
-      { value: "7", label: "Core Skills" }
+      { value: "2nd Yr", label: "MIT ADT (2025–2029)" },
+      { value: "2", label: "Projects Built" },
+      { value: "2", label: "Cisco Certificates" }
     ],
+    universityLogo: "assets/logos/mit-adt-seal.png",
     email: "rudraksingh40@gmail.com",
     resumeUrl: "#contact",
     socials: [
@@ -41,13 +66,10 @@ window.PORTFOLIO_DATA = {
 
   /**
    * CONTACT FORM SETTINGS
-   * Choose one provider:
-   * - "mailto"    : Works immediately with zero setup (opens user's email app).
-   * - "netlify"   : Free built-in backend when hosted on Netlify (no API key needed!).
-   * - "web3forms" : Free email delivery on GitHub Pages/Vercel/anywhere.
-   *                 Get a free key at https://web3forms.com and paste below.
-   * - "formspree" : Free email delivery on GitHub Pages/Vercel/anywhere.
-   *                 Create a form at https://formspree.io and paste endpoint below.
+   * - "netlify"   : Free built-in backend on Netlify (active!).
+   * - "web3forms" : Free email delivery on GitHub Pages/Vercel.
+   * - "formspree" : Free email delivery on GitHub Pages/Vercel.
+   * - "mailto"    : Direct email client fallback.
    */
   contactForm: {
     provider: "netlify",
@@ -59,18 +81,35 @@ window.PORTFOLIO_DATA = {
     {
       degree: "Bachelor of Technology in Computer Science Engineering",
       institution: "MIT Art, Design & Technology University, Pune",
-      period: "",
-      score: "",
+      institutionLogo: "assets/logos/mit-adt-seal.png",
+      institutionUrl: "https://mituniversity.ac.in",
+      period: "2025 – 2029 (Expected)",
+      currentYear: "Second Year (SY) — Currently Pursuing",
+      duration: {
+        totalYears: 4,
+        completedYears: 1.5,
+        studiedLabel: "~1.5 Years Studied",
+        remainingLabel: "~2.5 Years Remaining",
+        totalLabel: "4 Years (8 Semesters)",
+        progressPercent: 38,
+        milestones: [
+          { year: "Y1", label: "2025–26", status: "done" },
+          { year: "Y2", label: "2026–27", status: "current" },
+          { year: "Y3", label: "2027–28", status: "upcoming" },
+          { year: "Y4", label: "2028–29", status: "upcoming" }
+        ]
+      },
+      score: "2nd Year CSE • Pune, India",
       description:
-        "Building a strong foundation in programming, software development, and core computer science concepts.",
+        "Currently in my Second Year of the 4-year B.Tech Computer Science Engineering program. Building a strong foundation in programming, software development, and core computer science concepts while collaborating on real-world problem-solving projects.",
       coursework: [
-        "Data Structures and Algorithms",
-        "Object-Oriented Programming",
-        "Database Management Systems",
-        "Operating Systems",
-        "Software Engineering",
-        "Python Programming",
-        "C Programming"
+        { name: "Data Structures and Algorithms", icon: "dsa" },
+        { name: "Object-Oriented Programming", icon: "oop" },
+        { name: "Database Management Systems", icon: "dbms" },
+        { name: "Operating Systems", icon: "os" },
+        { name: "Software Engineering", icon: "se" },
+        { name: "Python Programming", logo: "assets/logos/python.svg" },
+        { name: "C Programming", logo: "assets/logos/c.svg" }
       ]
     }
   ],
@@ -78,16 +117,21 @@ window.PORTFOLIO_DATA = {
   skills: [
     {
       category: "Programming",
-      items: ["Python Programming", "C Programming"]
+      icon: "code",
+      items: [
+        { name: "Python Programming", logo: "assets/logos/python.svg", level: "Core & Cisco Certified" },
+        { name: "C Programming", logo: "assets/logos/c.svg", level: "Foundational" }
+      ]
     },
     {
       category: "Core Computer Science",
+      icon: "layers",
       items: [
-        "Data Structures and Algorithms",
-        "Object-Oriented Programming",
-        "Database Management Systems",
-        "Operating Systems",
-        "Software Engineering"
+        { name: "Data Structures and Algorithms", icon: "dsa", level: "Problem Solving" },
+        { name: "Object-Oriented Programming", icon: "oop", level: "Design Principles" },
+        { name: "Database Management Systems", icon: "dbms", level: "Data Modeling" },
+        { name: "Operating Systems", icon: "os", level: "System Concepts" },
+        { name: "Software Engineering", icon: "se", level: "SDLC & Craft" }
       ]
     }
   ],
@@ -98,14 +142,15 @@ window.PORTFOLIO_DATA = {
       title: "SwasthyaBandhu",
       category: "AI & Healthcare",
       featured: true,
+      logoIcon: "healthcare",
       summary:
         "An AI-based multilingual digital healthcare record management system for migrant workers.",
       details:
         "SwasthyaBandhu is an AI-based, multilingual system for managing digital healthcare records for migrant workers. It aims to make it easier for workers who move between places to keep and access their health records in a language they understand.",
       highlights: [
-        "Digital healthcare records for migrant workers",
-        "Multilingual, so records can be used in the worker's own language",
-        "AI-based record management"
+        "Digital healthcare records tailored for migrant workers",
+        "Multilingual support so records work in the user's own language",
+        "AI-assisted record organization and accessibility"
       ],
       tech: ["AI", "Multilingual", "Healthcare Records"],
       liveUrl: "",
@@ -117,14 +162,15 @@ window.PORTFOLIO_DATA = {
       title: "Unavailability of Charging Slots in Public Spaces",
       category: "Design Thinking",
       featured: true,
+      logoIcon: "charging",
       summary:
         "A design thinking project on the problem of too few charging slots in public spaces.",
       details:
-        "A design thinking project that looks at why people struggle to find an available charging slot in public spaces, and works towards practical solutions to the problem.",
+        "A design thinking project that looks at why people struggle to find an available charging slot in public spaces, and works towards practical, user-centered solutions to the problem.",
       highlights: [
-        "Studied a real everyday problem in public spaces",
-        "Applied the design thinking process to understand it",
-        "Worked towards practical solutions"
+        "Identified a real everyday pain point in busy public spaces",
+        "Applied the end-to-end design thinking process to empathize and ideate",
+        "Proposed practical, scalable solution concepts"
       ],
       tech: ["Design Thinking", "Problem Solving"],
       liveUrl: "",
@@ -137,6 +183,8 @@ window.PORTFOLIO_DATA = {
     {
       title: "Python Essentials 1",
       issuer: "Cisco Networking Academy",
+      issuerLogo: "assets/logos/cisco.svg",
+      secondaryLogo: "assets/logos/python.svg",
       year: "2026",
       category: "Certification",
       description:
@@ -145,7 +193,9 @@ window.PORTFOLIO_DATA = {
     },
     {
       title: "Python Essentials 2",
-      issuer: "Cisco Networking Academy",
+      issuer: "MIT ADT University × Cisco Networking Academy",
+      issuerLogo: "assets/logos/cisco.svg",
+      secondaryLogo: "assets/logos/mit-adt-seal.png",
       year: "2026",
       category: "Certification",
       description:
