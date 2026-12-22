@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of Rudra Alok Kumar Singh, Computer Science Engineering student: education, skills, projects, certifications, and contact." />
+  <title>Rudra Alok Kumar Singh — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%232563EB'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='system-ui,sans-serif' font-size='26' font-weight='700' fill='%23ffffff'%3ERS%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Go to top">
+        <span class="brand-mark" id="brand-initials">RS</span>
+        <span class="brand-name" id="brand-name">Rudra Alok Kumar Singh</span>
+      </a>
+
+      <nav class="nav" id="primary-nav" aria-label="Primary Navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#achievements" class="nav-link">Achievements</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle color theme" title="Toggle theme">
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+
+        <button class="icon-btn menu-toggle" id="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="primary-nav">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero / Introduction -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span id="hero-availability">Open to Internships & Collaborations</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I’m <span class="accent-text" id="hero-name">Rudra Alok Kumar Singh</span>.
+          </h1>
+          <p class="hero-role" id="hero-role">Computer Science Engineering Student</p>
+          <p class="hero-tagline" id="hero-tagline">
+            Computer Science Engineering student with a strong interest in technology, problem-solving, and building practical solutions.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">
+              <span>View Projects</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+          </div>
+
+          <div class="hero-socials" id="hero-socials" aria-label="Social links"></div>
+        </div>
+
+        <div class="hero-visual reveal" aria-hidden="true">
+          <div class="visual-card">
+            <div class="visual-grid-bg"></div>
+            <div class="monogram-ring">
+              <span class="monogram-text" id="hero-monogram">RS</span>
+            </div>
+            <div class="stats-row" id="hero-stats"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">01 / Introduction</span>
+          <h2 class="section-title" id="about-title">Learning by building practical solutions.</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text reveal" id="about-paragraphs"></div>
+          <div class="highlights-card reveal" id="about-highlights"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section class="section section-alt" id="education">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">02 / Education</span>
+          <h2 class="section-title">Academic background</h2>
+          <p class="section-subtitle">Foundations in programming, software development, and core computer science.</p>
+        </div>
+
+        <div class="timeline" id="education-list"></div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">03 / Skills</span>
+          <h2 class="section-title">Skills & knowledge</h2>
+          <p class="section-subtitle">Programming languages and core computer science subjects I work with.</p>
+        </div>
+
+        <div class="filter-tabs reveal" id="skill-filters" role="tablist" aria-label="Filter skills by category"></div>
+        <div class="skills-grid" id="skills-grid"></div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">04 / Projects</span>
+          <h2 class="section-title">Projects</h2>
+          <p class="section-subtitle">Click any project to read more about it.</p>
+        </div>
+
+        <div class="filter-tabs reveal" id="project-filters" role="tablist" aria-label="Filter projects by category"></div>
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- Achievements -->
+    <section class="section" id="achievements">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">05 / Achievements</span>
+          <h2 class="section-title">Certifications</h2>
+          <p class="section-subtitle">Certificates earned through the Cisco Networking Academy program.</p>
+        </div>
+
+        <div class="achievements-grid" id="achievements-grid"></div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">06 / Contact</span>
+          <h2 class="section-title">Get in touch</h2>
+          <p class="section-subtitle">Have an opportunity, a project to collaborate on, or a question? Send a message below.</p>
+        </div>
+
+        <div class="contact-grid">
+          <aside class="contact-info reveal">
+            <div class="info-block">
+              <span class="info-label">Direct Email</span>
+              <div class="email-row">
+                <a href="mailto:rudraksingh40@gmail.com" id="contact-email-link" class="contact-email">rudraksingh40@gmail.com</a>
+                <button type="button" class="copy-btn" id="copy-email-btn" aria-label="Copy email address">Copy</button>
+              </div>
+            </div>
+
+            <div class="info-block">
+              <span class="info-label">Availability</span>
+              <p class="info-text" id="contact-availability">Open to internships, collaborations, and new challenges.</p>
+            </div>
+
+            <div class="info-block">
+              <span class="info-label">Connect</span>
+              <div class="contact-socials" id="contact-socials"></div>
+            </div>
+
+            <p class="form-provider-note" id="form-provider-note"></p>
+          </aside>
+
+          <!-- Static attributes let Netlify Forms auto-detect this form on deploy -->
+          <form class='contact-form reveal' id='contact-form' method='POST' name='contact' novalidate>
+            <input type="hidden" name="form-name" value="contact" />
+            <p class="visually-hidden">
+              <label>Don’t fill this out if you’re human: <input name="bot-field" tabindex="-1" autocomplete="off" /></label>
+            </p>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Your name" required autocomplete="name" />
+                <span class="field-error" id="error-name" aria-live="polite"></span>
+              </div>
+
+              <div class="field">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required autocomplete="email" />
+                <span class="field-error" id="error-email" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="What’s this about?" required />
+              <span class="field-error" id="error-subject" aria-live="polite"></span>
+            </div>
+
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me about your project, role, or question..." required></textarea>
+              <span class="field-error" id="error-message" aria-live="polite"></span>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary" id="submit-btn">
+                <span id="submit-label">Send Message</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="m22 2-7 20-4-9-9-4Z"></path>
+                  <path d="M22 2 11 13"></path>
+                </svg>
+              </button>
+            </div>
+
+            <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">© <span id="footer-year">2026</span> <span id="footer-name">Rudra Alok Kumar Singh</span>. Built with clean HTML, CSS & JS.</p>
+      <a href="#top" class="back-to-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-dialog">
+      <button type="button" class="icon-btn modal-close" id="modal-close" aria-label="Close project details">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 6 6 18"></path>
+          <path d="m6 6 12 12"></path>
+        </svg>
+      </button>
+      <span class="eyebrow" id="modal-category"></span>
+      <h3 class="modal-title" id="modal-title"></h3>
+      <p class="modal-description" id="modal-details"></p>
+      <div class="modal-section">
+        <h4 class="modal-subtitle">Key Highlights</h4>
+        <ul class="modal-list" id="modal-highlights"></ul>
+      </div>
+      <div class="tag-row" id="modal-tech"></div>
+      <div class="modal-links" id="modal-links"></div>
+    </div>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
