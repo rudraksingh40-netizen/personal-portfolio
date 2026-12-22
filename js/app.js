@@ -177,7 +177,10 @@
   $("#hero-name").textContent = profile.name;
   $("#hero-role").textContent = profile.role;
   $("#hero-tagline").textContent = profile.tagline;
-  $("#hero-monogram").textContent = profile.initials;
+  const heroMonogram = $("#hero-monogram");
+  if (heroMonogram) heroMonogram.textContent = profile.initials;
+  const heroAvatar = $("#hero-avatar");
+  if (heroAvatar && profile.avatarUrl) heroAvatar.src = safeUrl(profile.avatarUrl);
   $("#about-title").textContent = profile.aboutTitle;
   $("#footer-name").textContent = profile.name;
   $("#footer-year").textContent = String(new Date().getFullYear());
