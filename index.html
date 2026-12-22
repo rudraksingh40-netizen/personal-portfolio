@@ -3,16 +3,27 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Portfolio of Rudra Alok Kumar Singh, Computer Science Engineering student: education, skills, projects, certifications, and contact." />
+  <meta name="description" content="Portfolio of Rudra Alok Kumar Singh — Second-Year Computer Science Engineering student at MIT ADT University, Pune (2025–2029). Education, skills, projects, certifications, and contact." />
   <title>Rudra Alok Kumar Singh — Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%232563EB'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='system-ui,sans-serif' font-size='26' font-weight='700' fill='%23ffffff'%3ERS%3C/text%3E%3C/svg%3E" />
+  <link rel="icon" type="image/png" href="assets/logos/mit-adt-seal.png" />
   <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- MAXIMUS UI 3D-Inspired Interactive Background Layers -->
+  <div class="bg-nebula" id="bg-nebula" aria-hidden="true">
+    <span class="nebula-orb orb-1"></span>
+    <span class="nebula-orb orb-2"></span>
+    <span class="nebula-orb orb-3"></span>
+  </div>
+  <canvas class="bg-canvas" id="bg-canvas" aria-hidden="true"></canvas>
 
   <!-- Header -->
   <header class="site-header" id="site-header">
@@ -58,17 +69,30 @@
     <section class="hero" id="top">
       <div class="container hero-grid">
         <div class="hero-content reveal">
-          <div class="status-pill">
-            <span class="status-dot" aria-hidden="true"></span>
-            <span id="hero-availability">Open to Internships & Collaborations</span>
+          <div class="hero-badges">
+            <div class="status-pill">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span id="hero-availability">Open to Internships & Collaborations</span>
+            </div>
+            <a href="#education" class="uni-pill" aria-label="View education at MIT ADT University">
+              <img src="assets/logos/mit-adt-seal.png" alt="MIT ADT University logo" class="uni-pill-logo" />
+              <span id="hero-uni-badge">2nd Year (SY) B.Tech CSE • MIT ADT University</span>
+            </a>
           </div>
 
           <h1 class="hero-title">
-            Hi, I’m <span class="accent-text" id="hero-name">Rudra Alok Kumar Singh</span>.
+            Hi, I’m <span class="accent-gradient" id="hero-name">Rudra Alok Kumar Singh</span>.
           </h1>
-          <p class="hero-role" id="hero-role">Computer Science Engineering Student</p>
+          <p class="hero-role">
+            <span id="hero-role">Computer Science Engineering Student</span>
+            <span class="hero-rotating-wrap" aria-live="polite">
+              <span class="rotating-sep">—</span>
+              <span id="hero-rotating" class="rotating-text">2nd Year CS Student @ MIT ADT University</span>
+              <span class="typing-cursor" aria-hidden="true"></span>
+            </span>
+          </p>
           <p class="hero-tagline" id="hero-tagline">
-            Computer Science Engineering student with a strong interest in technology, problem-solving, and building practical solutions.
+            Second-year Computer Science Engineering student at MIT Art, Design & Technology University, Pune — passionate about technology, problem-solving, and building practical solutions.
           </p>
 
           <div class="hero-cta">
@@ -79,18 +103,51 @@
                 <path d="m12 5 7 7-7 7"></path>
               </svg>
             </a>
-            <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+            <a href="#education" class="btn btn-secondary">
+              <img src="assets/logos/mit-adt-seal.png" alt="" class="btn-mini-logo" aria-hidden="true" />
+              <span>Education & Timeline</span>
+            </a>
+            <a href="#contact" class="btn btn-ghost">Get in Touch</a>
           </div>
 
           <div class="hero-socials" id="hero-socials" aria-label="Social links"></div>
         </div>
 
-        <div class="hero-visual reveal" aria-hidden="true">
-          <div class="visual-card">
+        <div class="hero-visual reveal">
+          <div class="visual-card" id="hero-tilt-card">
             <div class="visual-grid-bg"></div>
+
+            <!-- Floating Brand / Tech Badges -->
+            <div class="orbit-chip chip-mit" title="MIT ADT University, Pune">
+              <img src="assets/logos/mit-adt-seal.png" alt="MIT ADT University" />
+              <span>MIT ADT</span>
+            </div>
+            <div class="orbit-chip chip-python" title="Python Programming">
+              <img src="assets/logos/python.svg" alt="Python" />
+              <span>Python</span>
+            </div>
+            <div class="orbit-chip chip-c" title="C Programming">
+              <img src="assets/logos/c.svg" alt="C" />
+              <span>C</span>
+            </div>
+            <div class="orbit-chip chip-cisco" title="Cisco Networking Academy Certified">
+              <img src="assets/logos/cisco.svg" alt="Cisco" class="mono-logo-img" />
+              <span>Cisco</span>
+            </div>
+
             <div class="monogram-ring">
+              <span class="monogram-orbit" aria-hidden="true"></span>
               <span class="monogram-text" id="hero-monogram">RS</span>
             </div>
+
+            <div class="hero-card-uni">
+              <img src="assets/logos/mit-adt-seal.png" alt="MIT ADT University seal" class="hero-card-seal" />
+              <div>
+                <div class="hero-card-uni-name">MIT ADT University, Pune</div>
+                <div class="hero-card-uni-sub">B.Tech CSE • 2025 – 2029 (2nd Year)</div>
+              </div>
+            </div>
+
             <div class="stats-row" id="hero-stats"></div>
           </div>
         </div>
@@ -106,8 +163,8 @@
         </div>
 
         <div class="about-grid">
-          <div class="about-text reveal" id="about-paragraphs"></div>
-          <div class="highlights-card reveal" id="about-highlights"></div>
+          <div class="about-text glass-panel reveal" id="about-paragraphs"></div>
+          <div class="highlights-card spotlight-card reveal" id="about-highlights"></div>
         </div>
       </div>
     </section>
@@ -117,8 +174,8 @@
       <div class="container">
         <div class="section-header reveal">
           <span class="eyebrow">02 / Education</span>
-          <h2 class="section-title">Academic background</h2>
-          <p class="section-subtitle">Foundations in programming, software development, and core computer science.</p>
+          <h2 class="section-title">Academic journey</h2>
+          <p class="section-subtitle">Currently in Second Year at MIT Art, Design & Technology University, Pune.</p>
         </div>
 
         <div class="timeline" id="education-list"></div>
@@ -144,8 +201,8 @@
       <div class="container">
         <div class="section-header reveal">
           <span class="eyebrow">04 / Projects</span>
-          <h2 class="section-title">Projects</h2>
-          <p class="section-subtitle">Click any project to read more about it.</p>
+          <h2 class="section-title">Selected projects</h2>
+          <p class="section-subtitle">Click any project card to explore full details and key highlights.</p>
         </div>
 
         <div class="filter-tabs reveal" id="project-filters" role="tablist" aria-label="Filter projects by category"></div>
@@ -159,7 +216,7 @@
         <div class="section-header reveal">
           <span class="eyebrow">05 / Achievements</span>
           <h2 class="section-title">Certifications</h2>
-          <p class="section-subtitle">Certificates earned through the Cisco Networking Academy program.</p>
+          <p class="section-subtitle">Verified credentials earned through Cisco Networking Academy & MIT ADT University.</p>
         </div>
 
         <div class="achievements-grid" id="achievements-grid"></div>
@@ -176,12 +233,23 @@
         </div>
 
         <div class="contact-grid">
-          <aside class="contact-info reveal">
+          <aside class="contact-info spotlight-card reveal">
             <div class="info-block">
               <span class="info-label">Direct Email</span>
               <div class="email-row">
                 <a href="mailto:rudraksingh40@gmail.com" id="contact-email-link" class="contact-email">rudraksingh40@gmail.com</a>
                 <button type="button" class="copy-btn" id="copy-email-btn" aria-label="Copy email address">Copy</button>
+              </div>
+            </div>
+
+            <div class="info-block">
+              <span class="info-label">University</span>
+              <div class="contact-uni-row">
+                <img src="assets/logos/mit-adt-seal.png" alt="MIT ADT University logo" class="contact-uni-logo" />
+                <div>
+                  <p class="info-strong">MIT ADT University, Pune</p>
+                  <p class="info-text">2nd Year B.Tech CSE (2025 – 2029)</p>
+                </div>
               </div>
             </div>
 
@@ -199,7 +267,15 @@
           </aside>
 
           <!-- Static attributes let Netlify Forms auto-detect this form on deploy -->
-          <form class='contact-form reveal' id='contact-form' method='POST' name='contact' novalidate>
+          <form
+            class="contact-form spotlight-card reveal"
+            id="contact-form"
+            name="contact"
+            method="POST"
+            data-netlify="true"
+            netlify-honeypot="bot-field"
+            novalidate
+          >
             <input type="hidden" name="form-name" value="contact" />
             <p class="visually-hidden">
               <label>Don’t fill this out if you’re human: <input name="bot-field" tabindex="-1" autocomplete="off" /></label>
@@ -251,10 +327,27 @@
   <!-- Footer -->
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p class="footer-copy">© <span id="footer-year">2026</span> <span id="footer-name">Rudra Alok Kumar Singh</span>. Built with clean HTML, CSS & JS.</p>
-      <a href="#top" class="back-to-top">Back to top ↑</a>
+      <div class="footer-brand">
+        <img src="assets/logos/mit-adt-seal.png" alt="MIT ADT University" class="footer-seal" />
+        <p class="footer-copy">© <span id="footer-year">2026</span> <span id="footer-name">Rudra Alok Kumar Singh</span> • B.Tech CSE, MIT ADT University.</p>
+      </div>
+      <div class="footer-right">
+        <span class="footer-credit">Interactive 3D backgrounds inspired by MAXIMUS UI</span>
+        <a href="#top" class="back-to-top">Back to top ↑</a>
+      </div>
     </div>
   </footer>
+
+  <!-- Interactive Background Scene Switcher -->
+  <div class="bg-switcher" id="bg-switcher">
+    <div class="bg-switcher-menu" role="group" aria-label="Choose interactive background"></div>
+    <button type="button" class="bg-switcher-toggle" aria-expanded="false" aria-label="Change interactive background">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"></path>
+      </svg>
+      <span id="bg-current-label">3D Network</span>
+    </button>
+  </div>
 
   <!-- Project Detail Modal -->
   <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
@@ -265,8 +358,13 @@
           <path d="m6 6 12 12"></path>
         </svg>
       </button>
-      <span class="eyebrow" id="modal-category"></span>
-      <h3 class="modal-title" id="modal-title"></h3>
+      <div class="modal-header-row">
+        <div class="modal-emblem" id="modal-emblem"></div>
+        <div>
+          <span class="eyebrow" id="modal-category"></span>
+          <h3 class="modal-title" id="modal-title"></h3>
+        </div>
+      </div>
       <p class="modal-description" id="modal-details"></p>
       <div class="modal-section">
         <h4 class="modal-subtitle">Key Highlights</h4>
@@ -278,6 +376,7 @@
   </div>
 
   <script src="js/config.js"></script>
+  <script src="js/backgrounds.js"></script>
   <script src="js/app.js"></script>
 </body>
 </html>
